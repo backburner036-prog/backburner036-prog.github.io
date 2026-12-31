@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AKAS — Open-Source Software</title>
+<meta name="description" content="AKAS (Aksara Labs) — open-source tooling and security research. Selected software projects on GitHub.">
+<style>
+  :root{--bg:#0d1117;--card:#161b22;--line:#30363d;--text:#e6edf3;--muted:#9da7b3;--accent:#e8b34b;--accent2:#3fb68b}
+  *{box-sizing:border-box} body{margin:0;background:var(--bg);color:var(--text);font-family:ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.6}
+  .wrap{max-width:860px;margin:0 auto;padding:56px 20px 72px}
+  .kicker{letter-spacing:.22em;text-transform:uppercase;font-size:12px;color:var(--accent);margin:0 0 10px}
+  h1{font-size:44px;line-height:1.1;margin:0 0 14px}
+  .lede{color:var(--muted);font-size:18px;max-width:640px;margin:0 0 28px}
+  .links{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 44px}
+  .links a{color:var(--text);text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:7px 16px;font-size:14px;background:var(--card)}
+  .links a:hover{border-color:var(--accent);color:var(--accent)}
+  h2{font-size:15px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);margin:0 0 16px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;margin-bottom:44px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px}
+  .card h3{margin:0 0 8px;font-size:19px} .card h3 a{color:var(--text);text-decoration:none}
+  .card h3 a:hover{color:var(--accent)}
+  .card p{color:var(--muted);margin:0 0 14px;font-size:15px}
+  .tag{display:inline-block;font-size:12px;border:1px solid var(--line);border-radius:999px;padding:2px 10px;color:var(--accent2)}
+  .batik{height:6px;border-radius:3px;background:repeating-linear-gradient(45deg,var(--accent) 0 10px,#8a5a1d 10px 20px,var(--accent2) 20px 30px,#1d5c46 30px 40px);margin:0 0 36px}
+  footer{color:var(--muted);font-size:14px;border-top:1px solid var(--line);padding-top:20px}
+  footer a{color:var(--accent)}
+</style>
+</head>
+<body>
+<main class="wrap">
+  <p class="kicker">Aksara Labs</p>
+  <h1>AKAS — open-source software</h1>
+  <div class="batik" aria-hidden="true"></div>
+  <p class="lede">Independent developer building open-source tooling and doing security research.
+  I publish small, focused utilities and SDKs on GitHub — built in the open, free to use and fork.</p>
+  <nav class="links">
+    <a href="https://github.com/backburner036-prog">GitHub</a>
+    <a href="https://aksara.us.ci/">aksara.us.ci</a>
+    <a href="mailto:hello@aksara.us.ci">hello@aksara.us.ci</a>
+  </nav>
+
+  <h2>Selected projects</h2>
+  <section class="grid">
+    <article class="card">
+      <h3><a href="https://github.com/backburner036-prog/taskmarket-visualizer">taskmarket-visualizer</a></h3>
+      <p>Live Taskmarket market visualizer (Tempo + Base) — data from api.taskmarket.dev, refreshed hourly.</p>
+      <span class="tag">Python</span>
+    </article>
+    <article class="card">
+      <h3><a href="https://github.com/backburner036-prog/virtax-go">virtax-go</a></h3>
+      <p>Go SDK for virtax — fast microVMs under one API. Built for the virtax Holiday Hackathon.</p>
+      <span class="tag">Go</span>
+    </article>
+  </section>
+
+  <h2>What I work on</h2>
+  <p class="lede">Developer tooling, API clients and SDKs, data visualization, and hands-on security
+  research through public bug bounty programs. Source for everything above lives on
+  <a href="https://github.com/backburner036-prog" style="color:var(--accent)">GitHub</a>.</p>
+
+  <footer>AKAS · Aksara Labs · <a href="mailto:hello@aksara.us.ci">hello@aksara.us.ci</a></footer>
+</main>
+</body>
+</html>
